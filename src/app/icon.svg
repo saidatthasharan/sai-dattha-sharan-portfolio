@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#111315" />
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#173F6E" stroke-width="2" />
+  <text x="32" y="38" text-anchor="middle" fill="#F8F7F4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="600" letter-spacing="2">SDS</text>
+</svg>
