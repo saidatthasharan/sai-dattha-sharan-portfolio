@@ -80,10 +80,10 @@ export function ContactSection() {
   return (
     <SectionFrame
       id="contact"
-      index="06"
+      index="08"
       label="Contact & Resume"
-      title="Let's build consequential products."
-      subtitle="Open to Senior Product Manager, AI Product Leadership, Enterprise Transformation, and strategic advisory conversations."
+      title="Let's build products that matter."
+      subtitle="Hyderabad, India · Open to relocation · Immediate joiner (subject to latest verified status)."
     >
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
         {/* Direct Channels & Resume Card */}
@@ -94,9 +94,9 @@ export function ContactSection() {
                 DIRECT CHANNELS
               </div>
               <p className="mt-3 text-sm leading-relaxed text-ink-secondary">
-                Based in <strong className="font-medium text-ink">{SITE_CONFIG.location}</strong>.
-                Direct email and LinkedIn are the fastest ways to reach me for leadership roles,
-                product architecture discussions, or founder collaborations.
+                Based in <strong className="font-medium text-ink">{SITE_CONFIG.location}</strong>{" "}
+                and open to relocation. Reach out for Product Manager, AI Product, Technical
+                Program Management, or Enterprise Transformation roles.
               </p>
 
               {/* Email Copy Box */}
@@ -130,6 +130,12 @@ export function ContactSection() {
                 >
                   {SITE_CONFIG.email}
                 </a>
+                <div className="mt-2 border-t border-rule/80 pt-2 font-mono text-[11px] text-ink-secondary">
+                  Phone:{" "}
+                  <a href={`tel:${SITE_CONFIG.phone}`} className="text-ink hover:text-accent">
+                    {SITE_CONFIG.phone}
+                  </a>
+                </div>
               </div>
 
               {/* Verified Social Links */}

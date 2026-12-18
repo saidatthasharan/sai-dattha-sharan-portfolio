@@ -6,11 +6,12 @@ import { Menu, X, FileText, ArrowUpRight } from "lucide-react";
 import { SITE_CONFIG } from "@/data/portfolio";
 
 const NAV_ITEMS = [
-  { label: "Profile", href: "/#profile" },
+  { label: "About", href: "/#about" },
+  { label: "Products", href: "/#work" },
   { label: "Experience", href: "/#experience" },
-  { label: "Case Studies", href: "/#work" },
-  { label: "Architecture", href: "/#architecture" },
-  { label: "Capabilities", href: "/#capabilities" },
+  { label: "Thinking", href: "/#thinking" },
+  { label: "Skills", href: "/#capabilities" },
+  { label: "Achievements", href: "/#achievements" },
   { label: "Contact", href: "/#contact" },
 ];
 

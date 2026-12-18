@@ -1,9 +1,11 @@
 import { HeroSection } from "@/components/HeroSection";
 import { ProfileSection } from "@/components/ProfileSection";
-import { ExperienceSection } from "@/components/ExperienceSection";
 import { ProjectsSection } from "@/components/ProjectsSection";
+import { ExperienceSection } from "@/components/ExperienceSection";
+import { ProductThinkingSection } from "@/components/ProductThinkingSection";
 import { ArchitectureSection } from "@/components/ArchitectureSection";
 import { CapabilitiesSection } from "@/components/CapabilitiesSection";
+import { AchievementsEducationSection } from "@/components/AchievementsEducationSection";
 import { ContactSection } from "@/components/ContactSection";
 
 export default function HomePage() {
@@ -11,10 +13,12 @@ export default function HomePage() {
     <>
       <HeroSection />
       <ProfileSection />
-      <ExperienceSection />
       <ProjectsSection />
+      <ExperienceSection />
+      <ProductThinkingSection />
       <ArchitectureSection />
       <CapabilitiesSection />
+      <AchievementsEducationSection />
       <ContactSection />
     </>
   );

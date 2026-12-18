@@ -151,7 +151,7 @@ export function BlueprintViewer({
                       ? `Feeds → ${blueprint.nodes[index + 1].step}`
                       : "Terminal Sink"}
                   </span>
-                  <span className={isSelected ? "text-sky-300" : "text-slate-500"}>
+                  <span className={isSelected ? "text-sky-300" : "text-slate-300"}>
                     {isSelected ? "Inspecting" : "Inspect"}
                   </span>
                 </div>
@@ -232,7 +232,7 @@ export function ArchitectureSection() {
   return (
     <SectionFrame
       id="architecture"
-      index="04"
+      index="05"
       label="System Architecture"
       title="Built for governance, isolation, and auditability."
       subtitle="Interactive technical blueprints drawn directly from repository architecture docs and Terraform modules."

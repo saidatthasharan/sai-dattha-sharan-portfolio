@@ -30,22 +30,23 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
   title: {
-    default: `${SITE_CONFIG.name} — Founder-Operator & AI Product Leader`,
+    default: `${SITE_CONFIG.shortName} | Product Manager, AI Product Builder & Enterprise SaaS`,
     template: `%s · ${SITE_CONFIG.shortName}`,
   },
   description:
-    "Portfolio of Sai Dattha Sharan I S V — Founder-Operator, AI Product & Transformation Leader, and Enterprise Technology Program Manager. Former Bosch India & Loyalty Juggernaut; builder of MyMark, Urbana, ProcureIQ, and RevOps IQ.",
+    "Executive product portfolio of Sai Dattha Sharan I S V — Product Manager, AI Product Builder, Founder-Operator & Technical Program Manager. Former Bosch India Assistant Manager, Loyalty Juggernaut Senior Product Specialist, and founder of MyMark & Urbana.",
   keywords: [
     "Sai Dattha Sharan",
-    "AI Product Manager",
-    "Founder-Operator",
-    "Enterprise Technology Program Manager",
+    "Product Manager",
+    "AI Product Builder",
+    "B2B SaaS",
+    "Technical Program Manager",
     "Bosch India",
     "Loyalty Juggernaut",
-    "MyMark",
     "Urbana",
     "ProcureIQ",
     "RevOps IQ",
+    "MyMark ERP Ops",
     "Hyderabad",
   ],
   authors: [{ name: SITE_CONFIG.name, url: SITE_CONFIG.linkedinUrl }],
@@ -55,15 +56,15 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: SITE_CONFIG.siteUrl,
     siteName: SITE_CONFIG.name,
-    title: `${SITE_CONFIG.name} — Founder-Operator & AI Product Leader`,
+    title: `${SITE_CONFIG.shortName} | Product Manager, AI Product Builder & Enterprise SaaS`,
     description:
-      "6 years across enterprise OEM program management (Bosch India), AI SaaS (Loyalty Juggernaut), and independent AI product building (MyMark, Urbana, ProcureIQ, RevOps IQ).",
+      "From managing ₹100–500 Cr OEM engineering programs at Bosch India to building AI-enabled B2B SaaS products across Urbana, ProcureIQ, RevOps IQ, and MyMark.",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_CONFIG.name} — Founder-Operator & AI Product Leader`,
+    title: `${SITE_CONFIG.shortName} | Product Manager & AI Product Builder`,
     description:
-      "Turning enterprise complexity into shipped AI products. Case studies across MyMark, Urbana, ProcureIQ, RevOps IQ, and MyMark ERP Ops.",
+      "I turn complex business problems into products that work. Case studies across Bosch India, Urbana, ProcureIQ, MyMark ERP Ops, RevOps IQ, and MyMark AI LMS.",
   },
   robots: {
     index: true,
@@ -85,8 +86,7 @@ export default function RootLayout({
     name: SITE_CONFIG.name,
     url: SITE_CONFIG.siteUrl,
     email: `mailto:${SITE_CONFIG.email}`,
-    jobTitle:
-      "Founder-Operator, AI Product & Transformation Leader, Enterprise Technology Program Manager",
+    jobTitle: SITE_CONFIG.primaryPositioning,
     address: {
       "@type": "PostalAddress",
       addressLocality: "Hyderabad",
@@ -96,6 +96,10 @@ export default function RootLayout({
     alumniOf: [
       { "@type": "Organization", name: "Bosch India" },
       { "@type": "Organization", name: "Loyalty Juggernaut" },
+      { "@type": "Organization", name: "Chrysalis / EZ Vidya" },
+      { "@type": "CollegeOrUniversity", name: "BIHER" },
+      { "@type": "CollegeOrUniversity", name: "Symbiosis Centre for Distance Learning" },
+      { "@type": "CollegeOrUniversity", name: "MIT-WPU" },
     ],
   };
 
